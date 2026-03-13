@@ -1,0 +1,6 @@
+numpy
+sounddevice
+pygame
+opencv-python
+mediapipe
+scipy
